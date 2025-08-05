@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"></meta>
+<head>
+    <title>诡异</title>
+</head>
+<body>
+    <h1>你怎么那么自私</h1>
+    <span>呸(do)</span><br>
+    <span>呸(re)</span><br>
+    <span>呸-(re)|</span><br>
+    <span>呸-(re)</span><br>
+    <span>呸-(re)-</span><br>
+    <span>呸(mi)</span><br>
+    <span>呸(mi#)</span><br>
+    <span>呸(re)</span><br>
+    <span>呸(mi)</span><br>
+    <span>呸(do)|</span><br>
+    <span>呸(do)-</span><br>
+    <span>呸(do)</span><br>
+    <span>呸(do)~</span><br>
+    <span>。。。</span><br>
+    <div class="next">下一页</div>
+    <div class="back">上一页</div>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff8080, #ff3333);
+            color: #ffffff;
+        }
+        .next {
+            width: 100px;
+            height: 50px;
+            background-color: #ff4a4a;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.788);
+            cursor: pointer;
+            bottom: 20px;
+            right: 10px;
+            position: absolute;
+        }
+        .back {
+            width: 100px;
+            height: 50px;
+            background-color: #ff6565;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            cursor: pointer;
+            bottom: 20px;
+            right: 130px;
+            position: absolute;
+        }
+
+    </style>
+    <script>
+        var next = document.querySelector('.next');
+        next.onclick = function () {
+            window.location.href = "web4.html";
+        }
+        var back = document.querySelector('.back');
+        back.onclick = function () {
+            window.location.href = "web2.html";
+        }
+    </script>
+</body>

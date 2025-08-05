@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"></meta>
+<head>
+    <title>诡异</title>
+</head>
+<body>
+    <h1>嘟嘟</h1>
+    <span>杜甫是你爸</span><br>
+    <span>姑妈一米八</span><br>
+    <span>吃了红色肉</span><br>
+    <span>木马呀~木马呀~</span><br>
+    <span>你肉炖烂了</span><br>
+    <div class="next">下一页</div>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff8080, #ff3333);
+            color: #ffffff;
+        }
+        .next {
+            width: 100px;
+            height: 50px;
+            background-color: #ff4a4a;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.788);
+            cursor: pointer;
+            bottom: 20px;
+            right: 10px;
+            position: absolute;
+        }
+
+    </style>
+    <script>
+        var next = document.querySelector('.next');
+        next.onclick = function () {
+            window.location.href = "web2.html";
+        }
+    </script>
+</body>

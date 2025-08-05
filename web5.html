@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"></meta>
+<head>
+    <title>诡异</title>
+</head>
+<body>
+    <h1>诡异网页</h1>
+    <span>诡异</span><br>
+    <span>你再等几秒呢</span><br>
+    <span></span><br>
+    <span></span><br>
+    <span></span><br>
+    <div class="next">下一页</div>
+    <div class="back">上一页</div>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff8080, #ff3333);
+            color: #ffffff;
+        }
+        .next {
+            width: 100px;
+            height: 50px;
+            background-color: #ff4a4a;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.788);
+            cursor: pointer;
+            bottom: 20px;
+            right: 10px;
+            position: absolute;
+        }
+        .back {
+            width: 100px;
+            height: 50px;
+            background-color: #ff6565;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            cursor: pointer;
+            bottom: 20px;
+            right: 130px;
+            position: absolute;
+        }
+
+    </style>
+    <script>
+        var next = document.querySelector('.next');
+        next.onclick = function () {
+            window.location.href = "web6.html";
+        }
+        var back = document.querySelector('.back');
+        back.onclick = function () {
+            window.location.href = "web3.html";
+        }
+        let corruptionLevel = 0;
+        const maxCorruption = 5;
+
+        function progressiveCorruption() {
+            if(corruptionLevel >= maxCorruption) return;
+            
+            const elements = document.querySelectorAll('span, h1');
+            elements.forEach(el => {
+                const text = el.innerText;
+                // 随着污染等级增加，插入更多字符
+                const inserts = corruptionLevel * 2;
+                
+                let newText = text;
+                for(let i = 0; i < inserts; i++) {
+                    const pos = Math.floor(Math.random() * newText.length);
+                    const charCode = Math.floor(Math.random() * 1000) + 768; // 特殊字符范围
+                    newText = newText.slice(0, pos) + 
+                            String.fromCharCode(charCode) + 
+                            newText.slice(pos);
+                }
+                el.innerText = newText;
+            });
+            
+            corruptionLevel++;
+            setTimeout(progressiveCorruption, 2000);
+        }
+
+        // 点击下一页时重置污染等级
+        document.querySelector('.next').addEventListener('click', () => {
+            corruptionLevel = 0;
+        });
+
+        progressiveCorruption()
+    </script>
+</body>

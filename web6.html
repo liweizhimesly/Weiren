@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"></meta>
+<head>
+    <title>诡异</title>
+</head>
+<body>
+    <h1>你再点下一页有惊喜</h1>
+    <div class="next">下一页</div>
+    <div class="back">上一页</div>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff8080, #ff3333);
+            color: #ffffff;
+        }
+        .next {
+            width: 100px;
+            height: 50px;
+            background-color: #ff2121;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            filter: drop-shadow(0 0 10px rgb(255, 255, 255));
+            cursor: pointer;
+            bottom: 20px;
+            right: 10px;
+            position: absolute;
+        }
+        .back {
+            width: 100px;
+            height: 50px; 
+            background-color: #ff6565;
+            border-radius: 10px;
+            line-height: 45px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            cursor: pointer;
+            bottom: 20px;
+            right: 130px;
+            position: absolute;
+        }
+
+    
+    </style>
+    <script>
+        var next = document.querySelector('.next');
+        next.onclick = function () {
+            window.location.href = 'https://www.bilibili.com/video/BV1GJ411x7h7/?spm_id_from=333.337.search-card.all.click';//你被骗了经典视频Never gonna give you up
+        }
+        var back = document.querySelector('.back');
+        back.onclick = function () {
+            window.location.href = "web5.html";
+        }
+    </script>
+    
+</body>
